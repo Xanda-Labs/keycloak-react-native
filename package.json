@@ -2,7 +2,7 @@
   "name": "@deron/keycloak-react-native",
   "version": "1.0.0",
   "description": "Move a React Native or Expo app's logins to Keycloak: PKCE login in the system browser, tokens in secure storage, refresh, authenticated fetch and logout.",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "main": "./src/index.js",
   "exports": {
