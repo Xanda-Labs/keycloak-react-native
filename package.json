@@ -1,0 +1,44 @@
+{
+  "name": "@deron/keycloak-react-native",
+  "version": "1.0.0",
+  "description": "Move a React Native or Expo app's logins to Keycloak: PKCE login in the system browser, tokens in secure storage, refresh, authenticated fetch and logout.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./expo": "./src/expo.js",
+    "./bare": "./src/bare.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "peerDependencies": {
+    "expo-auth-session": ">=6",
+    "expo-secure-store": ">=14",
+    "expo-web-browser": ">=14",
+    "react": ">=18",
+    "react-native-app-auth": ">=8",
+    "react-native-keychain": ">=9"
+  },
+  "peerDependenciesMeta": {
+    "expo-auth-session": {
+      "optional": true
+    },
+    "expo-secure-store": {
+      "optional": true
+    },
+    "expo-web-browser": {
+      "optional": true
+    },
+    "react-native-app-auth": {
+      "optional": true
+    },
+    "react-native-keychain": {
+      "optional": true
+    }
+  }
+}

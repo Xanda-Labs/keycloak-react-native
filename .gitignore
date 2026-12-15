@@ -1,0 +1,5 @@
+node_modules/
+example-expo/node_modules/
+example-expo/.expo/
+example-expo/ios/
+example-expo/android/
